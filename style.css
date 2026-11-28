@@ -218,7 +218,7 @@ nav ul li a:hover {
     font-family: 'Montserrat', sans-serif;
     font-weight: 700; /* Έντονο Montserrat */
     font-size: 2.5rem;
-    color: #1e395f; /* Πιο καθαρό στην οθόνη */
+    color: rgba(30, 57, 95, 0.5); /* Πιο καθαρό στην οθόνη */
     display: block;
     margin-bottom: 10px;
 }
