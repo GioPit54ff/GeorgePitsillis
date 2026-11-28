@@ -14,14 +14,14 @@ html {
 body {
     font-family: 'Roboto', sans-serif;
     background-color: #fff;
-    color: #408D3C;
+    color: #1E3A5F;
     line-height: 1.6;
     cursor: url('Cursor-Grey-24.svg') 0 0, auto;
 }
 
 a {
     text-decoration: none;
-    color: #408D3C;
+    color: #1E3A5F;
     cursor: url('Cursor-Grey-24.svg') 0 0, auto;
 }
 
@@ -63,7 +63,7 @@ header {
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     font-size: 1.6rem;
-    color: #408D3C;
+    color: #1E3A5F;
 }
 
 .tagline {
@@ -85,7 +85,7 @@ nav ul li a {
     font-size: 1rem;
     padding: 8px 12px;
     transition: 0.3s ease;
-    color: #408D3C;
+    color: #1E3A5F;
 }
 
 nav ul li a:hover {
@@ -108,7 +108,7 @@ nav ul li a:hover {
     width: 26px;
     height: 2px;
     margin: 5px auto;
-    background-color: #408D3C;
+    background-color: #1E3A5F;
     transition: all 0.3s ease;
 }
 
@@ -149,7 +149,7 @@ nav ul li a:hover {
     position: absolute;
     bottom: 10%;
     left: 15%;
-    background-color: #408D3C;
+    background-color: #1E3A5F;
     color: #fff;
     padding: 12px 20px;
     font-size: 1.6rem;
@@ -184,7 +184,7 @@ nav ul li a:hover {
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     font-size: 2.5rem;
-    color: #408D3C;
+    color: #1E3A5F;
     margin-top: 5px;
 }
 
@@ -211,7 +211,7 @@ nav ul li a:hover {
 .service-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 20px rgba(64, 141, 60, 0.1);
-    border-color: #408D3C;
+    border-color: #1E3A5F;
 }
 
 .service-number {
@@ -227,7 +227,7 @@ nav ul li a:hover {
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     font-size: 1.4rem;
-    color: #408D3C;
+    color: #1E3A5F;
     margin-bottom: 15px;
 }
 
@@ -242,7 +242,7 @@ nav ul li a:hover {
    FOOTER
    ========================================================================== */
 footer {
-    background-color: #408D3C;
+    background-color: #1E3A5F;
     margin-top: -2px;
     padding: 20px 5px;
     text-align: left;
